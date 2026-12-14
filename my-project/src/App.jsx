@@ -20,7 +20,7 @@ import Navbar from './components/Navbar';
 import { AppLink, RouterProvider } from './components/AppRouter';
 import { useAppRouter } from './hooks/useAppRouter';
 
-const CONTACT_EMAIL = 'yellowpurple2504@gmail.com';
+const CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL || 'yellowpurple2504@gmail.com';
 
 const programs = [
   {
