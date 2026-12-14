@@ -9,6 +9,7 @@ import {
   useTransform,
 } from 'framer-motion';
 import { FiArrowRight, FiCheck, FiMail } from 'react-icons/fi';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Hero from './components/Hero';
 import LearningPages, {
   ArithmeticLesson,
@@ -616,6 +617,7 @@ function App() {
       <RouterProvider>
         <AppContent />
       </RouterProvider>
+      <SpeedInsights />
     </MotionConfig>
   );
 }
