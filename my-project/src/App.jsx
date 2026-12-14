@@ -28,7 +28,7 @@ const programs = [
     title: 'Mari Mengenal Angka',
     description: 'Kenali angka 1 sampai 10 melalui gambar yang jelas, papan manik hitung, dan suara yang bisa diputar berulang kali.',
     image: '/img/mari mengenal angka.jpg',
-    href: '/facility.html',
+    href: '/mengenal-angka.html',
     link: 'Mulai belajar angka',
     featured: true,
     chips: [
@@ -41,7 +41,7 @@ const programs = [
     title: 'Operator Aritmatika',
     description: 'Kenali tanda tambah (+), kurang (−), kali (×), dan bagi (÷) dengan contoh visual.',
     image: '/img/aritmatika.jpg',
-    href: '/team.html',
+    href: '/aritmatika.html',
     link: 'Lihat operator',
     chips: [
       { label: '+  −  ×  ÷', bg: 'var(--coral-soft)', color: 'var(--coral-ink)' },
@@ -51,7 +51,7 @@ const programs = [
     title: 'Mari Berhitung',
     description: 'Berlatih operasi hitung dasar secara bertahap dengan bantuan balok visual.',
     image: '/img/mari berhitung.jpg',
-    href: '/call-to-action.html',
+    href: '/berhitung.html',
     link: 'Pilih latihan',
     chips: [
       { label: 'Latihan Bertahap', bg: 'var(--emerald-soft)', color: 'var(--emerald-ink)' },
@@ -228,7 +228,7 @@ function HomePage() {
               mengenal angka dan memahami matematika dasar melalui pengalaman
               belajar yang lebih visual dan mudah diikuti.
             </p>
-            <AppLink className="btn btn-secondary" href="/about.html">
+            <AppLink className="btn btn-secondary" href="/tentang.html">
               <span>Kenali kami</span>
               <FiArrowRight size={17} aria-hidden="true" />
             </AppLink>
@@ -402,7 +402,7 @@ function FeaturePage({ type }) {
             </ul>
             <AppLink
               className="btn btn-primary"
-              href={isNumbers ? '/appointment.html' : '/testimonial.html'}
+              href={isNumbers ? '/belajar-angka.html' : '/operator.html'}
             >
               <span>{isNumbers ? 'Mulai mengenal angka' : 'Lihat materi operator'}</span>
               <FiArrowRight size={18} aria-hidden="true" />
@@ -537,11 +537,11 @@ function Footer() {
           </p>
         </div>
         <nav className="footer-nav" aria-label="Navigasi footer">
-          <AppLink href="/about.html">Tentang kami</AppLink>
-          <AppLink href="/facility.html">Mengenal angka</AppLink>
-          <AppLink href="/team.html">Aritmatika</AppLink>
-          <AppLink href="/call-to-action.html">Berhitung</AppLink>
-          <AppLink href="/contact.html">Kontak</AppLink>
+          <AppLink href="/tentang.html">Tentang kami</AppLink>
+          <AppLink href="/mengenal-angka.html">Mengenal angka</AppLink>
+          <AppLink href="/aritmatika.html">Aritmatika</AppLink>
+          <AppLink href="/berhitung.html">Berhitung</AppLink>
+          <AppLink href="/kontak.html">Kontak</AppLink>
         </nav>
         <a className="footer-email-link" href={`mailto:${CONTACT_EMAIL}`}>
           <FiMail size={16} aria-hidden="true" />
@@ -562,19 +562,19 @@ function AppContent() {
   let page;
   if (path === '/') {
     page = <HomePage />;
-  } else if (path === '/about.html') {
+  } else if (path === '/tentang.html' || path === '/about.html') {
     page = <AboutPage />;
-  } else if (path === '/facility.html') {
+  } else if (path === '/mengenal-angka.html' || path === '/facility.html') {
     page = <FeaturePage type="numbers" />;
-  } else if (path === '/appointment.html') {
+  } else if (path === '/belajar-angka.html' || path === '/appointment.html') {
     page = <NumberLesson />;
-  } else if (path === '/team.html') {
+  } else if (path === '/aritmatika.html' || path === '/team.html') {
     page = <FeaturePage type="operators" />;
-  } else if (path === '/testimonial.html') {
+  } else if (path === '/operator.html' || path === '/testimonial.html') {
     page = <LearningPages />;
-  } else if (path === '/call-to-action.html' || path === '/classes.html' || path === '/404.html') {
+  } else if (path === '/berhitung.html' || path === '/call-to-action.html' || path === '/classes.html') {
     page = <ArithmeticMenu />;
-  } else if (path === '/pertambahan.html') {
+  } else if (path === '/penjumlahan.html' || path === '/pertambahan.html') {
     page = <ArithmeticLesson key="addition" operation="addition" />;
   } else if (path === '/pengurangan.html') {
     page = <ArithmeticLesson key="subtraction" operation="subtraction" />;
@@ -582,9 +582,9 @@ function AppContent() {
     page = <ArithmeticLesson key="multiplication" operation="multiplication" />;
   } else if (path === '/pembagian.html') {
     page = <ArithmeticLesson key="division" operation="division" />;
-  } else if (path === '/selamatop.html') {
+  } else if (path === '/selesai.html' || path === '/selamatop.html') {
     page = <SuccessPage />;
-  } else if (path === '/contact.html') {
+  } else if (path === '/kontak.html' || path === '/contact.html') {
     page = <ContactPage />;
   } else {
     page = <NotFoundPage />;

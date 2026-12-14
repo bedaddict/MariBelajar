@@ -6,31 +6,30 @@ import { useAppRouter } from '../hooks/useAppRouter';
 
 const links = [
   { href: '/', label: 'Beranda', matches: ['/'] },
-  { href: '/about.html', label: 'Tentang', matches: ['/about.html'] },
+  { href: '/tentang.html', label: 'Tentang', matches: ['/tentang.html'] },
   {
-    href: '/facility.html',
+    href: '/mengenal-angka.html',
     label: 'Mengenal angka',
-    matches: ['/facility.html', '/appointment.html'],
+    matches: ['/mengenal-angka.html', '/belajar-angka.html'],
   },
   {
-    href: '/team.html',
+    href: '/aritmatika.html',
     label: 'Aritmatika',
-    matches: ['/team.html', '/testimonial.html'],
+    matches: ['/aritmatika.html', '/operator.html'],
   },
   {
-    href: '/call-to-action.html',
+    href: '/berhitung.html',
     label: 'Berhitung',
     matches: [
-      '/call-to-action.html',
-      '/classes.html',
-      '/pertambahan.html',
+      '/berhitung.html',
+      '/penjumlahan.html',
       '/pengurangan.html',
       '/perkalian.html',
       '/pembagian.html',
-      '/selamatop.html',
+      '/selesai.html',
     ],
   },
-  { href: '/contact.html', label: 'Kontak', matches: ['/contact.html'] },
+  { href: '/kontak.html', label: 'Kontak', matches: ['/kontak.html'] },
 ];
 
 function Navbar() {

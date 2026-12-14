@@ -233,11 +233,11 @@ function Hero() {
             disleksia, memudahkan belajar dengan cara yang unik dan menyenangkan.
           </p>
           <div className="hero-cta-row">
-            <AppLink className="btn btn-primary" href="/facility.html">
+            <AppLink className="btn btn-primary" href="/mengenal-angka.html">
               <span>Mulai belajar angka</span>
               <FiArrowRight size={18} aria-hidden="true" />
             </AppLink>
-            <AppLink className="btn btn-secondary" href="/call-to-action.html">
+            <AppLink className="btn btn-secondary" href="/berhitung.html">
               <span>Latihan berhitung</span>
             </AppLink>
           </div>

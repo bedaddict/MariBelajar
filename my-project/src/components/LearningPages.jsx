@@ -32,7 +32,7 @@ const operations = [
     finishTitle: 'Yeyy! Kamu makin jago menjumlahkan!',
     finishCopy: 'Lima soal penjumlahan berhasil kamu selesaikan dengan hebat. Siap mencoba kombinasi angka baru?',
     symbol: '+',
-    href: '/pertambahan.html',
+    href: '/penjumlahan.html',
     accent: '#1d56c8',
     soft: '#e7effe',
     ink: '#143f96',
@@ -448,7 +448,7 @@ export function NumberLesson() {
                 <MontessoriMedalSvg accent="#1d56c8" secondary="#f0ad1a" />
                 <h2>Belajar angka 1 sampai 10 selesai!</h2>
                 <p>Kamu hebat! Semua angka dari satu sampai sepuluh sudah dipelajari.</p>
-                <AppLink className="btn btn-primary" href="/testimonial.html">
+                <AppLink className="btn btn-primary" href="/operator.html">
                   <span>Kenali operator aritmatika</span>
                   <FiArrowRight size={17} aria-hidden="true" />
                 </AppLink>
@@ -639,7 +639,7 @@ export default function OperatorsLesson() {
                   Sekarang kamu sudah mengenal tanda tambah (+), kurang (−), kali (×),
                   dan bagi (÷). Siap mencoba latihan berhitung?
                 </p>
-                <AppLink className="btn btn-primary" href="/call-to-action.html">
+                <AppLink className="btn btn-primary" href="/berhitung.html">
                   <span>Mulai latihan berhitung</span>
                   <FiArrowRight size={18} aria-hidden="true" />
                 </AppLink>
@@ -978,7 +978,7 @@ export function ArithmeticLesson({ operation: operationKey }) {
                   transition={{ delay: 0.1 }}
                 >
                   {isLastQuestion ? (
-                    <AppLink className="btn btn-primary" href={`/selamatop.html?op=${operation.key}`}>
+                    <AppLink className="btn btn-primary" href={`/selesai.html?op=${operation.key}`}>
                       <span>Selesai</span>
                       <FiArrowRight size={18} aria-hidden="true" />
                     </AppLink>
@@ -999,11 +999,11 @@ export function ArithmeticLesson({ operation: operationKey }) {
         </div>
 
         <div className="lesson-nav-bar">
-          <AppLink className="btn btn-secondary" href="/call-to-action.html">
+          <AppLink className="btn btn-secondary" href="/berhitung.html">
             <FiArrowLeft size={18} aria-hidden="true" />
             <span>Pilih latihan lain</span>
           </AppLink>
-          <AppLink className="text-action-link" href="/testimonial.html">
+          <AppLink className="text-action-link" href="/operator.html">
             <span>Pelajari ulang lambang operator</span>
             <FiArrowRight size={17} aria-hidden="true" />
           </AppLink>
@@ -1021,7 +1021,7 @@ export function SuccessPage() {
   const heading = operation?.finishTitle || 'Yeyy! Terus semangat belajar!';
   const copy = operation?.finishCopy
     || 'Setiap latihan adalah langkah baru. Coba lagi untuk mendapatkan urutan soal baru.';
-  const retryHref = operation?.href || '/pertambahan.html';
+  const retryHref = operation?.href || '/penjumlahan.html';
   const accent = operation?.accent || '#178254';
 
   return (
@@ -1042,7 +1042,7 @@ export function SuccessPage() {
               <FiRotateCcw size={17} aria-hidden="true" />
               <span>Kerjakan soal kembali</span>
             </AppLink>
-            <AppLink className="btn btn-primary" href="/call-to-action.html">
+            <AppLink className="btn btn-primary" href="/berhitung.html">
               <span>Pilih latihan lain</span>
               <FiArrowRight size={18} aria-hidden="true" />
             </AppLink>
